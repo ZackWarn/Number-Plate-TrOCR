@@ -4,8 +4,6 @@
 
 An image-based automatic number plate recognition (ANPR) prototype for Indian vehicle plates. It combines object detection, image enhancement, and OCR in a small Gradio interface.
 
-> **Project status:** Prototype / learning project. Recognition results are not guaranteed and should be checked by a person. This repository contains the Colab notebook and example input/output images; it does not include a test dataset, benchmark results, or trained model weights.
-
 ## What it does
 
 The notebook provides a Gradio interface for uploading a vehicle image. After upload, it processes the image through these steps:
@@ -91,8 +89,3 @@ The images are stored in `result/input/` and `result/output/`. They contain visi
 
 Model weights are fetched at runtime rather than stored in this repository. No dataset or quantitative evaluation results are currently included.
 
-## Potential next steps
-
-- Evaluate on a held-out, labeled dataset and report detection and character-recognition metrics separately.
-- Replace the heuristic OCR score with a meaningful confidence method and test plate-format rules against varied valid formats.
-- Add a reproducible environment file and a non-notebook entry point if the project is extended beyond Colab.
