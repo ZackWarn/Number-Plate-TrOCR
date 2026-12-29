@@ -4,7 +4,7 @@
 
 An image-based automatic number plate recognition (ANPR) prototype for Indian vehicle plates. It combines object detection, image enhancement, and OCR in a small Gradio interface.
 
-> **Project status:** Prototype / learning project. Recognition results are not guaranteed and should be checked by a person. This repository currently contains the Colab notebook; it does not include a test dataset, benchmark results, or trained model weights.
+> **Project status:** Prototype / learning project. Recognition results are not guaranteed and should be checked by a person. This repository contains the Colab notebook and example input/output images; it does not include a test dataset, benchmark results, or trained model weights.
 
 ## What it does
 
@@ -78,13 +78,14 @@ The following before/after pair demonstrates the notebook output:
 
 The input image is Getty-sourced. Permission to publish the input and annotated output has been confirmed by the project owner. Credit the original image to Getty Images and retain any applicable license or permission details. Educational purpose or attribution alone does not establish fair use; usage rights are specific to the image and jurisdiction.
 
-Both files are stored in `result/input/` and `result/output/` so they can be pushed with the README. The images contain visible registration plates; publish them only under the confirmed permission and avoid using real plate data beyond the demo.
+The images are stored in `result/input/` and `result/output/`. They contain visible registration plates; publish them only under the confirmed permission and avoid using real plate data beyond the demo.
 
 ## Repository contents
 
 | File | Description |
 | --- | --- |
 | [`ANPR_gradio.ipynb`](ANPR_gradio.ipynb) | Complete notebook: model setup, enhancement, detection, OCR, and Gradio UI |
+| `assets/pipeline.svg` | Diagram of the image-processing pipeline |
 | `result/input/vehicle.jpg` | Demo input image |
 | `result/output/annotated-result.png` | Annotated detection and OCR output |
 
